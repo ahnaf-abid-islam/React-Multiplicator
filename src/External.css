@@ -1,0 +1,12 @@
+#button{
+    background-image: linear-gradient(darkgreen, green, lightgreen );
+    border-radius: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+#container{
+    margin-left: 800px;
+    width: auto;
+    padding-right: 100px;
+}
